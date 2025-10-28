@@ -34,7 +34,7 @@ class RolaOthman {
 </ul>
 
 ## 🧰 Tech Toolbox
-<p align="center"> <img src="https://skillicons.dev/icons?i=php,laravel,cs,dotnet,java,python,javascript,html,css,bootstrap,mysql,jquery,git,github,vscode,visualstudio" /></p>
+<p align="center"> <img src="https://skillicons.dev/icons?i=php,laravel,angular,cs,dotnet,java,python,javascript,typescript,html,css,bootstrap,mysql,sqlite,jquery,git,github,vscode,visualstudio" /></p>
 
 <hr />
 
