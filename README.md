@@ -17,7 +17,7 @@ class RolaOthman {
   string role = "Software Engineer";
   string[] skills = {
     "Laravel and ASP.NET Core Blazor",
-    "Java, Python, JavaScript, VB, C#, PHP",
+    "C++, C#, PHP",
     "Clean & Scalable Code",
     "Problem Solving",
     "Team Collaboration"
@@ -34,7 +34,7 @@ class RolaOthman {
 </ul>
 
 ## 🧰 Tech Toolbox
-<p align="center"> <img src="https://skillicons.dev/icons?i=php,laravel,angular,cs,dotnet,java,python,javascript,typescript,html,css,bootstrap,mysql,sqlite,jquery,git,github,vscode,visualstudio" /></p>
+<p align="center"> <img src="https://skillicons.dev/icons?i=php,laravel,angular,cpp,cs,dotnet,java,python,javascript,typescript,html,css,bootstrap,mysql,sqlite,jquery,git,github,vscode,visualstudio" /></p>
 
 <hr />
 
