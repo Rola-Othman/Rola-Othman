@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Rola Othman 👋</h1>
-<h3 align="center">Software Engineer 👩‍💻 | Laravel & ASP.NET Core Blazor</h3>
+<h3 align="center">Software Devloper 👩‍💻 | Laravel & ASP.NET Core Blazor</h3>
 
 <p align="center">
 <!--   <a href="https://linkedin.com/in/rola-othman"><img src="https://img.shields.io/badge/Rola%20Othman%20Shubair-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a> -->
